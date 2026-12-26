@@ -1,0 +1,124 @@
+.carousel {
+  margin: 0 auto;
+  max-width: 1500px;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.carousel-image {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.carousel-arrow {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.9);
+  border: 0;
+  border-radius: 4px;
+  color: #131921;
+  cursor: pointer;
+  display: flex;
+  height: 48px;
+  justify-content: center;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+}
+
+.carousel-arrow:hover,
+.carousel-arrow:focus-visible,
+.carousel-play-toggle:hover,
+.carousel-play-toggle:focus-visible,
+.carousel-indicator:focus-visible {
+  outline: 2px solid #131921;
+  outline-offset: 2px;
+}
+
+.carousel-arrow svg {
+  fill: none;
+  height: 28px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+  width: 28px;
+}
+
+.carousel-arrow-previous {
+  left: 12px;
+}
+
+.carousel-arrow-next {
+  right: 12px;
+}
+
+.carousel-controls {
+  align-items: center;
+  background: rgba(19, 25, 33, 0.72);
+  border-radius: 20px;
+  bottom: 12px;
+  color: #fff;
+  display: flex;
+  gap: 12px;
+  left: 50%;
+  padding: 6px 12px;
+  position: absolute;
+  transform: translateX(-50%);
+}
+
+.carousel-play-toggle {
+  background: transparent;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  padding: 2px 4px;
+}
+
+.carousel-status {
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.carousel-indicators {
+  display: flex;
+  gap: 6px;
+}
+
+.carousel-indicator {
+  background: transparent;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  cursor: pointer;
+  height: 10px;
+  padding: 0;
+  width: 10px;
+}
+
+.carousel-indicator.is-active {
+  background: #fff;
+}
+
+@media (max-width: 480px) {
+  .carousel-arrow {
+    height: 40px;
+    width: 34px;
+  }
+
+  .carousel-arrow-previous {
+    left: 6px;
+  }
+
+  .carousel-arrow-next {
+    right: 6px;
+  }
+
+  .carousel-controls {
+    bottom: 6px;
+    gap: 8px;
+    padding: 4px 8px;
+  }
+}
