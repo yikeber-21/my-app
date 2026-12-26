@@ -3,6 +3,7 @@ import axios from 'axios'
 import { useParams } from 'react-router-dom'
 import Header from '../../Components/Header/Header'
 import CurencyFormat from '../../Components/CurencyFormat/CurencyFormat'
+import Loader from '../../Components/Loading/Loader'
 import './ProductDetail.css'
 
 function ProductDetail() {
@@ -11,13 +12,22 @@ function ProductDetail() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    axios.get(`https://fakestoreapi.com/products/${id}`)
+    setLoading(true)
+    axios
+      .get(`https://fakestoreapi.com/products/${id}`)
       .then((response) => setProduct(response.data))
       .catch(() => setProduct(null))
       .finally(() => setLoading(false))
   }, [id])
 
-  if (loading) return <p className="detail-status">Loading...</p>
+  if (loading) {
+    return (
+      <div>
+        <Header cartCount={Number(localStorage.getItem('cartCount') || 0)} />
+        <Loader />
+      </div>
+    )
+  }
   if (!product) return <p className="detail-status">Product not found.</p>
 
   return (

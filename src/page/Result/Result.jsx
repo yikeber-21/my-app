@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom'
 import axios from 'axios'
 import Header from '../../Components/Header/Header'
 import ProductsCard from '../../Components/Products/ProductsCard'
+import Loader from '../../Components/Loading/Loader'
 import { producturl } from '../../Api/endpoint'
 import './Result.css'
 
@@ -40,7 +41,7 @@ function Result() {
       <main className="result-page">
         <h1>Search results</h1>
         {query ? <p>Results for "{query}"</p> : <p>Enter a search term.</p>}
-        {loading && <p>Loading products...</p>}
+        {loading && <Loader />}
         {error && <p>{error}</p>}
         {!loading && !error && query && products.length === 0 && (
           <p>No products found.</p>
