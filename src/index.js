@@ -3,6 +3,15 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import Routing from './Router';
 
+document.addEventListener('click', (event) => {
+  const button = event.target.closest('button');
+  if (!button) return;
+
+  button.classList.remove('button-action-effect');
+  void button.offsetWidth;
+  button.classList.add('button-action-effect');
+  window.setTimeout(() => button.classList.remove('button-action-effect'), 450);
+});
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
