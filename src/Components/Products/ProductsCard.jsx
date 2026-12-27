@@ -19,7 +19,11 @@ function ProductsCard({ product, onAddToCart }) {
           </div>
         </div>
       </a>
-      <button className="product-card__add-button" type="button" onClick={onAddToCart}>
+      <button
+        className="product-card__add-button"
+        type="button"
+        onClick={() => onAddToCart(product)}
+      >
         Add to cart
       </button>
     </article>

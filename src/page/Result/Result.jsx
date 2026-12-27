@@ -5,6 +5,7 @@ import Header from '../../Components/Header/Header'
 import ProductsCard from '../../Components/Products/ProductsCard'
 import Loader from '../../Components/Loading/Loader'
 import { producturl } from '../../Api/endpoint'
+import { addCartItem, getCartItems } from '../../Api/cart'
 import './Result.css'
 
 function Result() {
@@ -13,6 +14,7 @@ function Result() {
   const [products, setProducts] = useState([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
+  const [cartItems, setCartItems] = useState(() => getCartItems())
 
   useEffect(() => {
     if (!query) {
@@ -37,7 +39,7 @@ function Result() {
 
   return (
     <div>
-      <Header cartCount={Number(localStorage.getItem('cartCount') || 0)} />
+      <Header cartCount={cartItems.length} />
       <main className="result-page">
         <h1>Search results</h1>
         {query ? <p>Results for "{query}"</p> : <p>Enter a search term.</p>}
@@ -52,10 +54,7 @@ function Result() {
               <ProductsCard
                 key={product.id}
                 product={product}
-                onAddToCart={() => {
-                  const cartCount = Number(localStorage.getItem('cartCount') || 0) + 1
-                  localStorage.setItem('cartCount', String(cartCount))
-                }}
+                onAddToCart={(cartProduct) => setCartItems(addCartItem(cartProduct))}
               />
             ))}
           </section>
