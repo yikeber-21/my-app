@@ -1,9 +1,22 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import Rating from '@mui/material/Rating'
 import CurencyFormat from '../CurencyFormat/CurencyFormat'
 
 function ProductsCard({ product, onAddToCart }) {
     const {id,title,image,rating,price} =product
+    const [added, setAdded] = useState(false)
+
+    useEffect(() => {
+      if (!added) return undefined
+      const timer = window.setTimeout(() => setAdded(false), 1200)
+      return () => window.clearTimeout(timer)
+    }, [added])
+
+    const handleAddToCart = () => {
+      onAddToCart(product)
+      setAdded(true)
+    }
+
   return (
     <article className="product-card">
       <a className="product-card__link" href={`/product/${id}`}>
@@ -20,11 +33,12 @@ function ProductsCard({ product, onAddToCart }) {
         </div>
       </a>
       <button
-        className="product-card__add-button"
+        className={`product-card__add-button${added ? ' is-added' : ''}`}
         type="button"
-        onClick={() => onAddToCart(product)}
+        onClick={handleAddToCart}
+        aria-live="polite"
       >
-        Add to cart
+        {added ? 'Added!' : 'Add to cart'}
       </button>
     </article>
   )

@@ -2,4 +2,6 @@
 .product-detail { max-width: 1100px; margin: 24px auto; display: grid; grid-template-columns: 420px 1fr; gap: 40px; background: #fff; padding: 32px; }
 .product-detail img { width: 100%; max-height: 420px; object-fit: contain; }
 .product-detail__add-button { background: #ffd814; border: 1px solid #fcd200; border-radius: 20px; cursor: pointer; font: inherit; margin-top: 16px; min-height: 36px; padding: 8px 32px; }
+.product-detail__add-button.is-added { background: #7ed957; border-color: #69c642; font-weight: 700; animation: detail-add-to-cart-light 1200ms ease-out; }
+@keyframes detail-add-to-cart-light { 0% { box-shadow: 0 0 0 0 rgba(126, 217, 87, 0.8); } 45% { box-shadow: 0 0 14px 5px rgba(126, 217, 87, 0.65); } 100% { box-shadow: 0 0 0 0 rgba(126, 217, 87, 0); } }
 @media (max-width: 700px) { .product-detail { grid-template-columns: 1fr; } }

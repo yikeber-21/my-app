@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import Header from '../../Components/Header/Header'
 import CurrencyFormat from '../../Components/CurencyFormat/CurencyFormat'
 import { clearCartItems, getCartItems, removeCartItem } from '../../Api/cart'
@@ -6,6 +7,7 @@ import './Cart.css'
 
 function Cart() {
   const [cartItems, setCartItems] = useState(() => getCartItems())
+  const navigate = useNavigate()
 
   const clearCart = () => {
     setCartItems(clearCartItems())
@@ -41,7 +43,12 @@ function Cart() {
               <p className="cart-total">
                 Subtotal: <strong><CurrencyFormat Amount={total} /></strong>
               </p>
-              <button type="button" onClick={clearCart}>Clear cart</button>
+              <div className="cart-actions">
+                <button type="button" className="checkout-button" onClick={() => navigate('/payment')}>
+                  Proceed to checkout 
+                </button>
+                <button type="button" onClick={clearCart}>Clear cart</button>
+              </div>
             </>
           ) : (
             <p>Your Amazon cart is empty.</p>

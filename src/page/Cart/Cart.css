@@ -8,3 +8,5 @@
 .cart-item h2 { font-size: 16px; margin: 0 0 8px; }
 .cart-item button { background: transparent; color: #007185; text-decoration: underline; }
 .cart-total { font-size: 18px; }
+.cart-actions { display: flex; align-items: center; gap: 12px; }
+.cart-actions .checkout-button { background: #ffa41c; font-weight: 600; }

@@ -97,6 +97,25 @@
   background: #f7ca00;
 }
 
+.product-card__add-button.is-added {
+  background: #7ed957;
+  border-color: #69c642;
+  animation: add-to-cart-light 1200ms ease-out;
+  font-weight: 700;
+}
+
+@keyframes add-to-cart-light {
+  0% {
+    box-shadow: 0 0 0 0 rgba(126, 217, 87, 0.8);
+  }
+  45% {
+    box-shadow: 0 0 14px 5px rgba(126, 217, 87, 0.65);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(126, 217, 87, 0);
+  }
+}
+
 .product-card__add-button:focus-visible {
   outline: 3px solid #f3a847;
   outline-offset: 2px;

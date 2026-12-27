@@ -12,6 +12,7 @@ function ProductDetail() {
   const [product, setProduct] = useState(null)
   const [loading, setLoading] = useState(true)
   const [cartItems, setCartItems] = useState(() => getCartItems())
+  const [added, setAdded] = useState(false)
 
   useEffect(() => {
     setLoading(true)
@@ -21,6 +22,17 @@ function ProductDetail() {
       .catch(() => setProduct(null))
       .finally(() => setLoading(false))
   }, [id])
+
+  useEffect(() => {
+    if (!added) return undefined
+    const timer = window.setTimeout(() => setAdded(false), 1200)
+    return () => window.clearTimeout(timer)
+  }, [added])
+
+  const handleAddToCart = () => {
+    setCartItems(addCartItem(product))
+    setAdded(true)
+  }
 
   if (loading) {
     return (
@@ -42,11 +54,12 @@ function ProductDetail() {
           <CurencyFormat Amount={product.price} />
           <p>{product.description}</p>
           <button
-            className="product-detail__add-button"
+            className={`product-detail__add-button${added ? ' is-added' : ''}`}
             type="button"
-            onClick={() => setCartItems(addCartItem(product))}
+            onClick={handleAddToCart}
+            aria-live="polite"
           >
-            Add to cart
+            {added ? 'Added!' : 'Add to cart'}
           </button>
         </section>
       </main>
