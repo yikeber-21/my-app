@@ -2,6 +2,7 @@ import { ActionType } from "./action .type";
 
 export const initialCartState = {
   cartItems: [],
+  user:null
 };
 
 export function saveCartState(items) {
@@ -26,6 +27,11 @@ export function cartReducer(state = initialCartState, action) {
     case ActionType.CLEAR_CART:
       cartItems = [];
       break;
+    case ActionType.SET_USER:
+      return {
+        ...state,
+        user: action.payload
+      };
     default:
       return state;
   }

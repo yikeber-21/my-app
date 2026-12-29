@@ -1,15 +1,31 @@
 import './Header.css';
 import { useNavigate } from 'react-router-dom';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { onAuthStateChanged, signOut } from 'firebase/auth';
+import { auth } from '../../Utility/firebases';
 
 function Header({ cartCount }) {
   const navigate = useNavigate();
   const [searchTerm, setSearchTerm] = useState('');
+  const [user, setUser] = useState(null);
+  const accountName = user?.displayName || user?.email?.split('@')[0] || 'Amazon customer';
+
+  useEffect(() => {
+    const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
+      setUser(currentUser);
+    });
+
+    return unsubscribe;
+  }, []);
 
   const submitSearch = (event) => {
     event.preventDefault();
     const query = searchTerm.trim();
     if (query) navigate(`/search?q=${encodeURIComponent(query)}`);
+  };
+
+  const handleSignOut = async () => {
+    await signOut(auth);
   };
 
   return (
@@ -57,10 +73,17 @@ function Header({ cartCount }) {
             <strong>EN</strong>
             <span className="down-caret" aria-hidden="true" />
           </button>
-          <a className="header-account header-hover" href="/account">
-            <small>Hello, sign in</small>
-            <strong>Account &amp; Lists</strong>
-          </a>
+          {user ? (
+            <button className="header-account header-hover" type="button" onClick={handleSignOut}>
+              <small>{`Hello, ${accountName}`}</small>
+              <strong>Sign out</strong>
+            </button>
+          ) : (
+            <a className="header-account header-hover" href="/account">
+              <small>Hello, sign in</small>
+              <strong>Account &amp; Lists</strong>
+            </a>
+          )}
           <a className="header-orders header-hover" href="/orders">
             <small>Returns</small>
             <strong>&amp; Orders</strong>

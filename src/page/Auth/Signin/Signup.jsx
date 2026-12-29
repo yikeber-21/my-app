@@ -1,46 +1,86 @@
 import React, { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { createUserWithEmailAndPassword, signInWithEmailAndPassword } from 'firebase/auth'
-import { auth } from '../../../Utility/firebase'
+import { ClipLoader } from 'react-spinners'
+import { auth } from '../../../Utility/firebases'
 import './Signup.css'
+
+const getAuthErrorMessage = (error) => {
+  switch (error.code) {
+    case 'auth/email-already-in-use':
+      return 'An account already exists for this email.'
+    case 'auth/invalid-credential':
+    case 'auth/invalid-email':
+    case 'auth/user-not-found':
+    case 'auth/wrong-password':
+      return 'The email or password is incorrect.'
+    case 'auth/weak-password':
+      return 'Password must be at least 6 characters.'
+    case 'auth/operation-not-allowed':
+      return 'Email/password sign-in is disabled in Firebase.'
+    case 'auth/network-request-failed':
+      return 'Unable to reach Firebase. Check your connection.'
+    default:
+      return 'Authentication failed. Please try again.'
+  }
+}
 
 function Signup() {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
-  const [loading, setLoading] = useState(false)
+  const [loading, setLoading] = useState({
+    signin: false,
+    signup: false
+  })
+  const navigate = useNavigate()
 
   const handleSubmit = async (event) => {
     event.preventDefault()
     setError('')
-    setLoading(true)
+
+    if (!email.trim() || !password) {
+      setError('Enter your email and password.')
+      return
+    }
+
+    setLoading((current) => ({ ...current, signin: true }))
 
     try {
-      await signInWithEmailAndPassword(auth, email, password)
+      await signInWithEmailAndPassword(auth, email.trim(), password)
+      navigate('/', { replace: true })
     } catch (signInError) {
-      setError(signInError.message)
+      setError(getAuthErrorMessage(signInError))
     } finally {
-      setLoading(false)
+      setLoading((current) => ({ ...current, signin: false }))
     }
   }
 
-  const handleCreateAccount = async () => {
+  const handleCreateAccount = async (event) => {
+    event.preventDefault()
     setError('')
 
-    if (!email || !password) {
+    if (!email.trim() || !password) {
       setError('Enter your email and password to create an account.')
       return
     }
 
-    setLoading(true)
+    if (password.length < 6) {
+      setError('Password must be at least 6 characters.')
+      return
+    }
+
+    setLoading((current) => ({ ...current, signup: true }))
     try {
-      await createUserWithEmailAndPassword(auth, email, password)
+      await createUserWithEmailAndPassword(auth, email.trim(), password)
+      navigate('/', { replace: true })
     } catch (createError) {
-      setError(createError.message)
+      setError(getAuthErrorMessage(createError))
     } finally {
-      setLoading(false)
+      setLoading((current) => ({ ...current, signup: false }))
     }
   }
+
 
   return (
     <div className="auth-page">
@@ -66,8 +106,13 @@ function Signup() {
           required
         />
         {error && <p className="auth-error" role="alert">{error}</p>}
-        <button type="submit" disabled={loading}>
-          {loading ? 'Signing in...' : 'Continue'}
+        <button type="submit" disabled={loading.signin || loading.signup} name="signin">
+          {loading.signin ? (
+            <>
+              <ClipLoader size={16} color="#c92222" />
+              {' Signing in...'}
+            </>
+          ) : 'Sign in'}
         </button>
          <p className="auth-agreement">
         By continuing, you agree to use this Amazon clone for demonstration only.
@@ -75,8 +120,9 @@ function Signup() {
         <button
         type="button"
         className="create-account-button"
+        name="signup"
         onClick={handleCreateAccount}
-        disabled={loading}
+        disabled={loading.signin || loading.signup}
       >
         Create your Amazon account
       </button>

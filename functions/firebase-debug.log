@@ -1,0 +1,771 @@
+[debug] [2026-12-29T07:09:59.885Z] ----------------------------------------------------------------------
+[debug] [2026-12-29T07:09:59.892Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\SE.User\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start --only functions
+[debug] [2026-12-29T07:09:59.893Z] CLI Version:   16.0.1
+[debug] [2026-12-29T07:09:59.893Z] Platform:      win32
+[debug] [2026-12-29T07:09:59.893Z] Node Version:  v26.14.0
+[debug] [2026-12-29T07:09:59.893Z] Detected Agent: unknown
+[debug] [2026-12-29T07:09:59.894Z] Time:          Tue Dec 29 2026 10:09:59 GMT+0300 (East Africa Time)
+[debug] [2026-12-29T07:09:59.894Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-29T07:10:05.284Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-29T07:10:05.285Z] > authorizing via signed-in user (yikeberbiresaw20@gmail.com)
+[info] i  emulators: Starting emulators: functions {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: functions"}}
+[debug] [2026-12-29T07:10:05.349Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-29T07:10:05.351Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-12-29T07:10:05.368Z] Write emulator hub locator at C:\Users\SECE61~1.USE\AppData\Local\Temp\hub-clone-fd2b4.json
+[debug] [2026-12-29T07:10:05.417Z] [functions] Functions Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-29T07:10:05.417Z] [eventarc] Eventarc Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-29T07:10:05.417Z] [tasks] Cloud Tasks Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-29T07:10:05.418Z] late-assigned ports for functions and eventarc emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"functions":[{"address":"127.0.0.1","family":"IPv4","port":5001}],"eventarc":[{"address":"127.0.0.1","family":"IPv4","port":9299}],"tasks":[{"address":"127.0.0.1","family":"IPv4","port":9499}]},"metadata":{"message":"late-assigned ports for functions and eventarc emulators"}}
+[warn] !  functions: The following emulators are not running, calls to these services from the Functions emulator will affect production: apphosting, auth, firestore, database, hosting, pubsub, storage, dataconnect {"metadata":{"emulator":{"name":"functions"},"message":"The following emulators are not running, calls to these services from the Functions emulator will affect production: \u001b[1mapphosting, auth, firestore, database, hosting, pubsub, storage, dataconnect\u001b[22m"}}
+[debug] [2026-12-29T07:10:05.609Z] defaultcredentials: writing to file C:\Users\SE.User\AppData\Roaming\firebase\yikeberbiresaw20_gmail_com_application_default_credentials.json
+[debug] [2026-12-29T07:10:05.612Z] Setting GAC to C:\Users\SE.User\AppData\Roaming\firebase\yikeberbiresaw20_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\SE.User\\AppData\\Roaming\\firebase\\yikeberbiresaw20_gmail_com_application_default_credentials.json"}}
+[debug] [2026-12-29T07:10:05.616Z] Checked if tokens are valid: false, expires at: 1798527140705
+[debug] [2026-12-29T07:10:05.616Z] Checked if tokens are valid: false, expires at: 1798527140705
+[debug] [2026-12-29T07:10:05.617Z] > refreshing access token with scopes: []
+[debug] [2026-12-29T07:10:05.622Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-29T07:10:05.622Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-29T07:10:06.044Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-29T07:10:06.044Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-29T07:10:06.082Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/clone-fd2b4/adminSdkConfig [none]
+[debug] [2026-12-29T07:10:06.082Z] >>> [apiv2][(partial)header] GET https://firebase.googleapis.com/v1beta1/projects/clone-fd2b4/adminSdkConfig  x-goog-user-project=clone-fd2b4
+[debug] [2026-12-29T07:10:06.695Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/clone-fd2b4/adminSdkConfig 200
+[debug] [2026-12-29T07:10:06.696Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/clone-fd2b4/adminSdkConfig {"projectId":"clone-fd2b4","storageBucket":"clone-fd2b4.firebasestorage.app"}
+[info] i  ui: downloading ui-v1.15.1.zip... {"metadata":{"emulator":{"name":"ui"},"message":"downloading ui-v1.15.1.zip..."}}
+[debug] [2026-12-29T07:10:06.773Z] >>> [apiv2][query] GET https://storage.googleapis.com/firebase-preview-drop/emulator/ui-v1.15.1.zip 
+[debug] [2026-12-29T07:10:07.306Z] <<< [apiv2][status] GET https://storage.googleapis.com/firebase-preview-drop/emulator/ui-v1.15.1.zip 200
+[debug] [2026-12-29T07:10:07.306Z] <<< [apiv2][body] GET https://storage.googleapis.com/firebase-preview-drop/emulator/ui-v1.15.1.zip [stream]
+[debug] [2026-12-29T07:10:09.730Z] Data is 3641267
+[debug] [2026-12-29T07:10:09.730Z] [unzip] Entry: client/ (compressed_size=0 bytes, uncompressed_size=0 bytes)
+[debug] [2026-12-29T07:10:09.732Z] [unzip] Processing entry: client\
+[debug] [2026-12-29T07:10:09.733Z] [unzip] mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\
+[debug] [2026-12-29T07:10:09.738Z] [unzip] Entry: client/android-chrome-512x512.png (compressed_size=5369 bytes, uncompressed_size=5411 bytes)
+[debug] [2026-12-29T07:10:09.738Z] [unzip] Processing entry: client\android-chrome-512x512.png
+[debug] [2026-12-29T07:10:09.739Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client
+[debug] [2026-12-29T07:10:09.740Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\android-chrome-512x512.png
+[debug] [2026-12-29T07:10:09.747Z] [unzip] Entry: client/safari-pinned-tab.svg (compressed_size=1433 bytes, uncompressed_size=2611 bytes)
+[debug] [2026-12-29T07:10:09.747Z] [unzip] Processing entry: client\safari-pinned-tab.svg
+[debug] [2026-12-29T07:10:09.748Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client
+[debug] [2026-12-29T07:10:09.749Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\safari-pinned-tab.svg
+[debug] [2026-12-29T07:10:09.755Z] [unzip] Entry: client/robots.txt (compressed_size=26 bytes, uncompressed_size=26 bytes)
+[debug] [2026-12-29T07:10:09.755Z] [unzip] Processing entry: client\robots.txt
+[debug] [2026-12-29T07:10:09.755Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client
+[debug] [2026-12-29T07:10:09.757Z] [unzip] Writing file: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\robots.txt
+[debug] [2026-12-29T07:10:09.760Z] [unzip] Entry: client/android-chrome-192x192.png (compressed_size=2684 bytes, uncompressed_size=2684 bytes)
+[debug] [2026-12-29T07:10:09.761Z] [unzip] Processing entry: client\android-chrome-192x192.png
+[debug] [2026-12-29T07:10:09.761Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client
+[debug] [2026-12-29T07:10:09.762Z] [unzip] Writing file: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\android-chrome-192x192.png
+[debug] [2026-12-29T07:10:09.765Z] [unzip] Entry: client/index.html (compressed_size=1361 bytes, uncompressed_size=3071 bytes)
+[debug] [2026-12-29T07:10:09.766Z] [unzip] Processing entry: client\index.html
+[debug] [2026-12-29T07:10:09.766Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client
+[debug] [2026-12-29T07:10:09.767Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\index.html
+[debug] [2026-12-29T07:10:09.771Z] [unzip] Entry: client/manifest.json (compressed_size=245 bytes, uncompressed_size=551 bytes)
+[debug] [2026-12-29T07:10:09.772Z] [unzip] Processing entry: client\manifest.json
+[debug] [2026-12-29T07:10:09.772Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client
+[debug] [2026-12-29T07:10:09.773Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\manifest.json
+[debug] [2026-12-29T07:10:09.777Z] [unzip] Entry: client/browserconfig.xml (compressed_size=491 bytes, uncompressed_size=822 bytes)
+[debug] [2026-12-29T07:10:09.778Z] [unzip] Processing entry: client\browserconfig.xml
+[debug] [2026-12-29T07:10:09.778Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client
+[debug] [2026-12-29T07:10:09.780Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\browserconfig.xml
+[debug] [2026-12-29T07:10:09.785Z] [unzip] Entry: client/assets/ (compressed_size=0 bytes, uncompressed_size=0 bytes)
+[debug] [2026-12-29T07:10:09.785Z] [unzip] Processing entry: client\assets\
+[debug] [2026-12-29T07:10:09.785Z] [unzip] mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\
+[debug] [2026-12-29T07:10:09.789Z] [unzip] Entry: client/assets/extensions/ (compressed_size=0 bytes, uncompressed_size=0 bytes)
+[debug] [2026-12-29T07:10:09.789Z] [unzip] Processing entry: client\assets\extensions\
+[debug] [2026-12-29T07:10:09.789Z] [unzip] mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\extensions\
+[debug] [2026-12-29T07:10:09.791Z] [unzip] Entry: client/assets/extensions/default-extension.png (compressed_size=1646 bytes, uncompressed_size=1657 bytes)
+[debug] [2026-12-29T07:10:09.792Z] [unzip] Processing entry: client\assets\extensions\default-extension.png
+[debug] [2026-12-29T07:10:09.792Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\extensions
+[debug] [2026-12-29T07:10:09.794Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\extensions\default-extension.png
+[debug] [2026-12-29T07:10:09.798Z] [unzip] Entry: client/assets/index-BPfdN9-o.js (compressed_size=586035 bytes, uncompressed_size=2115018 bytes)
+[debug] [2026-12-29T07:10:09.799Z] [unzip] Processing entry: client\assets\index-BPfdN9-o.js
+[debug] [2026-12-29T07:10:09.801Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets
+[debug] [2026-12-29T07:10:09.803Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\index-BPfdN9-o.js
+[debug] [2026-12-29T07:10:09.856Z] [unzip] Entry: client/assets/index-Br0Bmbsm.css (compressed_size=36379 bytes, uncompressed_size=300112 bytes)
+[debug] [2026-12-29T07:10:09.856Z] [unzip] Processing entry: client\assets\index-Br0Bmbsm.css
+[debug] [2026-12-29T07:10:09.856Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets
+[debug] [2026-12-29T07:10:09.857Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\index-Br0Bmbsm.css
+[debug] [2026-12-29T07:10:09.865Z] [unzip] Entry: client/assets/img/ (compressed_size=0 bytes, uncompressed_size=0 bytes)
+[debug] [2026-12-29T07:10:09.866Z] [unzip] Processing entry: client\assets\img\
+[debug] [2026-12-29T07:10:09.866Z] [unzip] mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\img\
+[debug] [2026-12-29T07:10:09.868Z] [unzip] Entry: client/assets/img/database.png (compressed_size=29449 bytes, uncompressed_size=29988 bytes)
+[debug] [2026-12-29T07:10:09.868Z] [unzip] Processing entry: client\assets\img\database.png
+[debug] [2026-12-29T07:10:09.868Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\img
+[debug] [2026-12-29T07:10:09.869Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\img\database.png
+[debug] [2026-12-29T07:10:09.875Z] [unzip] Entry: client/assets/provider-icons/ (compressed_size=0 bytes, uncompressed_size=0 bytes)
+[debug] [2026-12-29T07:10:09.877Z] [unzip] Processing entry: client\assets\provider-icons\
+[debug] [2026-12-29T07:10:09.877Z] [unzip] mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\
+[debug] [2026-12-29T07:10:09.879Z] [unzip] Entry: client/assets/provider-icons/auth_service_saml.svg (compressed_size=575 bytes, uncompressed_size=1226 bytes)
+[debug] [2026-12-29T07:10:09.880Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_saml.svg
+[debug] [2026-12-29T07:10:09.881Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.883Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_saml.svg
+[debug] [2026-12-29T07:10:09.887Z] [unzip] Entry: client/assets/provider-icons/auth_service_facebook.svg (compressed_size=289 bytes, uncompressed_size=457 bytes)
+[debug] [2026-12-29T07:10:09.888Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_facebook.svg
+[debug] [2026-12-29T07:10:09.888Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.892Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_facebook.svg
+[debug] [2026-12-29T07:10:09.896Z] [unzip] Entry: client/assets/provider-icons/auth_service_mslive.svg (compressed_size=203 bytes, uncompressed_size=378 bytes)
+[debug] [2026-12-29T07:10:09.897Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_mslive.svg
+[debug] [2026-12-29T07:10:09.897Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.898Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_mslive.svg
+[debug] [2026-12-29T07:10:09.901Z] [unzip] Entry: client/assets/provider-icons/auth_service_phone.svg (compressed_size=261 bytes, uncompressed_size=414 bytes)
+[debug] [2026-12-29T07:10:09.901Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_phone.svg
+[debug] [2026-12-29T07:10:09.901Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.903Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_phone.svg
+[debug] [2026-12-29T07:10:09.907Z] [unzip] Entry: client/assets/provider-icons/auth_service_oidc.svg (compressed_size=414 bytes, uncompressed_size=858 bytes)
+[debug] [2026-12-29T07:10:09.908Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_oidc.svg
+[debug] [2026-12-29T07:10:09.908Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.909Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_oidc.svg
+[debug] [2026-12-29T07:10:09.915Z] [unzip] Entry: client/assets/provider-icons/auth_service_game_center.svg (compressed_size=991 bytes, uncompressed_size=3921 bytes)
+[debug] [2026-12-29T07:10:09.916Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_game_center.svg
+[debug] [2026-12-29T07:10:09.916Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.917Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_game_center.svg
+[debug] [2026-12-29T07:10:09.922Z] [unzip] Entry: client/assets/provider-icons/auth_service_yahoo.svg (compressed_size=577 bytes, uncompressed_size=1182 bytes)
+[debug] [2026-12-29T07:10:09.923Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_yahoo.svg
+[debug] [2026-12-29T07:10:09.923Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.924Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_yahoo.svg
+[debug] [2026-12-29T07:10:09.928Z] [unzip] Entry: client/assets/provider-icons/auth_service_play_games.svg (compressed_size=565 bytes, uncompressed_size=1173 bytes)
+[debug] [2026-12-29T07:10:09.928Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_play_games.svg
+[debug] [2026-12-29T07:10:09.928Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.929Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_play_games.svg
+[debug] [2026-12-29T07:10:09.935Z] [unzip] Entry: client/assets/provider-icons/auth_service_google.svg (compressed_size=409 bytes, uncompressed_size=720 bytes)
+[debug] [2026-12-29T07:10:09.936Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_google.svg
+[debug] [2026-12-29T07:10:09.936Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.936Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_google.svg
+[debug] [2026-12-29T07:10:09.941Z] [unzip] Entry: client/assets/provider-icons/auth_service_twitter.svg (compressed_size=444 bytes, uncompressed_size=751 bytes)
+[debug] [2026-12-29T07:10:09.941Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_twitter.svg
+[debug] [2026-12-29T07:10:09.941Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.943Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_twitter.svg
+[debug] [2026-12-29T07:10:09.948Z] [unzip] Entry: client/assets/provider-icons/auth_service_github.svg (compressed_size=466 bytes, uncompressed_size=838 bytes)
+[debug] [2026-12-29T07:10:09.949Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_github.svg
+[debug] [2026-12-29T07:10:09.949Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.950Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_github.svg
+[debug] [2026-12-29T07:10:09.952Z] [unzip] Entry: client/assets/provider-icons/auth_service_apple.svg (compressed_size=230 bytes, uncompressed_size=334 bytes)
+[debug] [2026-12-29T07:10:09.952Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_apple.svg
+[debug] [2026-12-29T07:10:09.953Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.954Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_apple.svg
+[debug] [2026-12-29T07:10:09.958Z] [unzip] Entry: client/assets/provider-icons/auth_service_email.svg (compressed_size=228 bytes, uncompressed_size=326 bytes)
+[debug] [2026-12-29T07:10:09.958Z] [unzip] Processing entry: client\assets\provider-icons\auth_service_email.svg
+[debug] [2026-12-29T07:10:09.959Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons
+[debug] [2026-12-29T07:10:09.960Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\provider-icons\auth_service_email.svg
+[debug] [2026-12-29T07:10:09.963Z] [unzip] Entry: client/assets/index-BPfdN9-o.js.map (compressed_size=2461679 bytes, uncompressed_size=10545422 bytes)
+[debug] [2026-12-29T07:10:09.964Z] [unzip] Processing entry: client\assets\index-BPfdN9-o.js.map
+[debug] [2026-12-29T07:10:09.965Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets
+[debug] [2026-12-29T07:10:09.966Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\assets\index-BPfdN9-o.js.map
+[debug] [2026-12-29T07:10:10.312Z] [unzip] Entry: client/apple-touch-icon.png (compressed_size=2123 bytes, uncompressed_size=2152 bytes)
+[debug] [2026-12-29T07:10:10.312Z] [unzip] Processing entry: client\apple-touch-icon.png
+[debug] [2026-12-29T07:10:10.312Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client
+[debug] [2026-12-29T07:10:10.313Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\apple-touch-icon.png
+[debug] [2026-12-29T07:10:10.316Z] [unzip] Entry: client/favicon.ico (compressed_size=2933 bytes, uncompressed_size=13294 bytes)
+[debug] [2026-12-29T07:10:10.317Z] [unzip] Processing entry: client\favicon.ico
+[debug] [2026-12-29T07:10:10.317Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client
+[debug] [2026-12-29T07:10:10.319Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\favicon.ico
+[debug] [2026-12-29T07:10:10.324Z] [unzip] Entry: client/favicon-16x16.png (compressed_size=293 bytes, uncompressed_size=293 bytes)
+[debug] [2026-12-29T07:10:10.325Z] [unzip] Processing entry: client\favicon-16x16.png
+[debug] [2026-12-29T07:10:10.325Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client
+[debug] [2026-12-29T07:10:10.326Z] [unzip] Writing file: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\favicon-16x16.png
+[debug] [2026-12-29T07:10:10.328Z] [unzip] Entry: client/mstile-150x150.png (compressed_size=2034 bytes, uncompressed_size=2034 bytes)
+[debug] [2026-12-29T07:10:10.328Z] [unzip] Processing entry: client\mstile-150x150.png
+[debug] [2026-12-29T07:10:10.328Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client
+[debug] [2026-12-29T07:10:10.329Z] [unzip] Writing file: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\mstile-150x150.png
+[debug] [2026-12-29T07:10:10.331Z] [unzip] Entry: client/favicon-32x32.png (compressed_size=475 bytes, uncompressed_size=475 bytes)
+[debug] [2026-12-29T07:10:10.331Z] [unzip] Processing entry: client\favicon-32x32.png
+[debug] [2026-12-29T07:10:10.331Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client
+[debug] [2026-12-29T07:10:10.333Z] [unzip] Writing file: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\client\favicon-32x32.png
+[debug] [2026-12-29T07:10:10.334Z] [unzip] Entry: server/ (compressed_size=0 bytes, uncompressed_size=0 bytes)
+[debug] [2026-12-29T07:10:10.335Z] [unzip] Processing entry: server\
+[debug] [2026-12-29T07:10:10.335Z] [unzip] mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\server\
+[debug] [2026-12-29T07:10:10.349Z] [unzip] Entry: server/server.mjs.map (compressed_size=216127 bytes, uncompressed_size=939541 bytes)
+[debug] [2026-12-29T07:10:10.351Z] [unzip] Processing entry: server\server.mjs.map
+[debug] [2026-12-29T07:10:10.352Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\server
+[debug] [2026-12-29T07:10:10.353Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\server\server.mjs.map
+[debug] [2026-12-29T07:10:10.367Z] [unzip] Entry: server/server.mjs (compressed_size=277383 bytes, uncompressed_size=943665 bytes)
+[debug] [2026-12-29T07:10:10.367Z] [unzip] Processing entry: server\server.mjs
+[debug] [2026-12-29T07:10:10.367Z] [unzip] else mkdir: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\server
+[debug] [2026-12-29T07:10:10.368Z] [unzip] deflating: C:\Users\SE.User\.cache\firebase\emulators\ui-v1.15.1\server\server.mjs
+[info] i  functions: Watching "C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions" for Cloud Functions... {"metadata":{"emulator":{"name":"functions"},"message":"Watching \"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\" for Cloud Functions..."}}
+[debug] [2026-12-29T07:10:10.396Z] Validating nodejs source
+[debug] [2026-12-29T07:10:15.445Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0",
+    "stripe": "^23.4.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^4.0.0"
+  },
+  "private": true
+}
+[debug] [2026-12-29T07:10:15.446Z] Building nodejs source
+[debug] [2026-12-29T07:10:15.446Z] Failed to find version of module node: reached end of search path C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\node_modules
+[warn] !  functions: Your requested "node" version "24" doesn't match your global version "26". Using node@26 from host. 
+[info] i  functions: Loaded environment variables from functions\.env 
+[debug] [2026-12-29T07:10:15.459Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-12-29T07:10:15.484Z] Found firebase-functions binary at 'C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8962
+
+[error] ◇ injected env (0) from .env
+
+[debug] [2026-12-29T07:10:20.349Z] Got response from /__/functions.yaml {"specVersion":"v1alpha1","endpoints":{"api":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":10,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"secretEnvironmentVariables":null,"platform":"gcfv2","labels":{},"httpsTrigger":{},"entryPoint":"api"}},"extensions":{},"requiredAPIs":[]}
+[info] +  functions: Loaded functions definitions from source: api. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: api."}}
+[info] +  functions[us-central1-api]: http function initialized (http://127.0.0.1:5001/clone-fd2b4/us-central1/api). {"metadata":{"emulator":{"name":"functions"},"message":"\u001b[1mhttp\u001b[22m function initialized (http://127.0.0.1:5001/clone-fd2b4/us-central1/api)."}}
+[debug] [2026-12-29T07:10:23.458Z] Could not find VSCode notification endpoint: TypeError: fetch failed. If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌───────────┬────────────────┬─────────────────────────────────┐
+│ Emulator  │ Host:Port      │ View in Emulator UI             │
+├───────────┼────────────────┼─────────────────────────────────┤
+│ Functions │ 127.0.0.1:5001 │ http://127.0.0.1:4000/functions │
+└───────────┴────────────────┴─────────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2026-12-29T07:14:50.022Z] File C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\package.json changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\package.json changed, reloading triggers"}}
+[debug] [2026-12-29T07:14:51.027Z] Validating nodejs source
+[debug] [2026-12-29T07:14:56.517Z] > [functions] package.json contents: {
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0",
+    "stripe": "^23.4.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^4.0.0"
+  },
+  "private": true
+}
+[debug] [2026-12-29T07:14:56.517Z] Building nodejs source
+[debug] [2026-12-29T07:14:56.518Z] Failed to find version of module node: reached end of search path C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\node_modules
+[warn] !  functions: Your requested "node" version "24" doesn't match your global version "26". Using node@26 from host. 
+[info] i  functions: Loaded environment variables from functions\.env 
+[debug] [2026-12-29T07:14:56.522Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-12-29T07:14:56.542Z] Found firebase-functions binary at 'C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8262
+
+[error] ◇ injected env (0) from .env
+
+[debug] [2026-12-29T07:15:01.704Z] File C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\package.json changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\package.json changed, reloading triggers"}}
+[debug] [2026-12-29T07:15:02.603Z] Got response from /__/functions.yaml {"specVersion":"v1alpha1","endpoints":{"api":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":10,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"secretEnvironmentVariables":null,"platform":"gcfv2","labels":{},"httpsTrigger":{},"entryPoint":"api"}},"extensions":{},"requiredAPIs":[]}
+[debug] [2026-12-29T07:15:02.707Z] Validating nodejs source
+[debug] [2026-12-29T07:15:08.507Z] > [functions] package.json contents: {
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0",
+    "stripe": "^23.4.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^4.0.0"
+  },
+  "private": true
+}
+[debug] [2026-12-29T07:15:08.507Z] Building nodejs source
+[debug] [2026-12-29T07:15:08.507Z] Failed to find version of module node: reached end of search path C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\node_modules
+[warn] !  functions: Your requested "node" version "24" doesn't match your global version "26". Using node@26 from host. 
+[info] i  functions: Loaded environment variables from functions\.env 
+[debug] [2026-12-29T07:15:08.513Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-12-29T07:15:08.535Z] Found firebase-functions binary at 'C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\node_modules\.bin\firebase-functions'
+[info] +  functions: Loaded functions definitions from source: api. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: api."}}
+[info] Serving at port 8502
+
+[error] ◇ injected env (0) from .env
+
+[debug] [2026-12-29T07:15:14.332Z] File C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\package.json changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\package.json changed, reloading triggers"}}
+[debug] [2026-12-29T07:15:15.335Z] Validating nodejs source
+[debug] [2026-12-29T07:15:21.560Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0",
+    "stripe": "^23.4.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^4.0.0"
+  },
+  "private": true
+}
+[debug] [2026-12-29T07:15:21.561Z] Building nodejs source
+[debug] [2026-12-29T07:15:21.561Z] Failed to find version of module node: reached end of search path C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\node_modules
+[warn] !  functions: Your requested "node" version "24" doesn't match your global version "26". Using node@26 from host. 
+[info] i  functions: Loaded environment variables from functions\.env 
+[debug] [2026-12-29T07:15:21.568Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-12-29T07:15:21.594Z] Found firebase-functions binary at 'C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8060
+
+[error] !!  functions: Failed to load function definition from source: FirebaseError: User code failed to load. Cannot determine backend specification. Timeout after 10000. See https://firebase.google.com/docs/functions/tips#avoid_deployment_timeouts_during_initialization' {"metadata":{"emulator":{"name":"functions"},"message":"Failed to load function definition from source: FirebaseError: User code failed to load. Cannot determine backend specification. Timeout after 10000. See https://firebase.google.com/docs/functions/tips#avoid_deployment_timeouts_during_initialization'"}}
+[error] ◇ injected env (0) from .env
+
+[debug] [2026-12-29T07:15:27.157Z] Got response from /__/functions.yaml {"specVersion":"v1alpha1","endpoints":{"api":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":10,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"secretEnvironmentVariables":null,"platform":"gcfv2","labels":{},"httpsTrigger":{},"entryPoint":"api"}},"extensions":{},"requiredAPIs":[]}
+[info] +  functions: Loaded functions definitions from source: api. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: api."}}
+[debug] [2026-12-29T07:29:04.840Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api-2026-12-29T07:29:04.840Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:29:04.841Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api-2026-12-29T07:29:04.840Z"],"workRunningCount":1}
+[debug] [2026-12-29T07:29:04.841Z] Accepted request GET /clone-fd2b4/us-central1/api --> us-central1-api
+[debug] [2026-12-29T07:29:04.847Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T07:29:04.848Z] [functions] Got req.url=/clone-fd2b4/us-central1/api, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api, mapping to path=/"}}
+[info] i  functions: Loaded environment variables from functions\.env 
+[debug] [2026-12-29T07:29:04.896Z] [worker-pool] addWorker(us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] addWorker(us-central1-api)"}}
+[debug] [2026-12-29T07:29:04.897Z] [worker-pool] Adding worker with key us-central1-api, total=1 {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] Adding worker with key us-central1-api, total=1"}}
+[debug] [2026-12-29T07:29:13.233Z] [runtime-status] [9136] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.10.0","resolution":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\node_modules\\firebase-admin\\lib\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [9136] Resolved module firebase-admin {\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\\\\node_modules\\\\firebase-admin\\\\lib\\\\index.js\"}"}}
+[debug] [2026-12-29T07:29:13.237Z] [runtime-status] [9136] Resolved module firebase-functions {"declared":true,"installed":true,"version":"7.4.1","resolution":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\node_modules\\firebase-functions\\lib\\v2\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [9136] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"7.4.1\",\"resolution\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\\\\node_modules\\\\firebase-functions\\\\lib\\\\v2\\\\index.js\"}"}}
+[debug] [2026-12-29T07:29:13.238Z] [runtime-status] [9136] Outgoing network have been stubbed. [{"name":"http","status":"mocked"},{"name":"http","status":"mocked"},{"name":"https","status":"mocked"},{"name":"https","status":"mocked"},{"name":"net","status":"mocked"}] {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [9136] Outgoing network have been stubbed. [{\"name\":\"http\",\"status\":\"mocked\"},{\"name\":\"http\",\"status\":\"mocked\"},{\"name\":\"https\",\"status\":\"mocked\"},{\"name\":\"https\",\"status\":\"mocked\"},{\"name\":\"net\",\"status\":\"mocked\"}]"}}
+[debug] [2026-12-29T07:29:13.240Z] [runtime-status] [9136] Resolved module firebase-functions {"declared":true,"installed":true,"version":"7.4.1","resolution":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\node_modules\\firebase-functions\\lib\\v2\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [9136] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"7.4.1\",\"resolution\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\\\\node_modules\\\\firebase-functions\\\\lib\\\\v2\\\\index.js\"}"}}
+[debug] [2026-12-29T07:29:13.240Z] [runtime-status] [9136] Detected firebase-functions v7+, skipping legacy stubs. {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [9136] Detected firebase-functions v7+, skipping legacy stubs."}}
+[debug] [2026-12-29T07:29:13.242Z] [runtime-status] [9136] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.10.0","resolution":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\node_modules\\firebase-admin\\lib\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [9136] Resolved module firebase-admin {\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\\\\node_modules\\\\firebase-admin\\\\lib\\\\index.js\"}"}}
+[debug] [2026-12-29T07:29:13.626Z] [runtime-status] [9136] Resolved module firebase-functions {"declared":true,"installed":true,"version":"7.4.1","resolution":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\node_modules\\firebase-functions\\lib\\v2\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [9136] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"7.4.1\",\"resolution\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\\\\node_modules\\\\firebase-functions\\\\lib\\\\v2\\\\index.js\"}"}}
+[debug] [2026-12-29T07:29:15.242Z] [runtime-status] [9136] firebase-admin has been stubbed. {"adminResolution":{"declared":true,"installed":true,"version":"13.10.0","resolution":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\node_modules\\firebase-admin\\lib\\index.js"}} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [9136] firebase-admin has been stubbed. {\"adminResolution\":{\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\\\\node_modules\\\\firebase-admin\\\\lib\\\\index.js\"}}"}}
+[info] >  ◇ injected env (0) from .env {"user":"◇ injected env (0) from .env","metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"\u001b[90m> \u001b[39m ◇ injected env (0) from .env"}}
+[debug] [2026-12-29T07:29:16.647Z] [runtime-status] [9136] Functions runtime initialized. {"cwd":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions","node_version":"26.14.0"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [9136] Functions runtime initialized. {\"cwd\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\",\"node_version\":\"26.14.0\"}"}}
+[debug] [2026-12-29T07:29:16.647Z] [runtime-status] [9136] Listening to port: \\?\pipe\fire_emu_2269373c77b9628a {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [9136] Listening to port: \\\\?\\pipe\\fire_emu_2269373c77b9628a"}}
+[debug] [2026-12-29T07:29:16.731Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T07:29:16.731Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T07:29:16.733Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T07:29:16.749Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 16.0604ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 16.0604ms"}}
+[debug] [2026-12-29T07:29:16.750Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T07:29:16.751Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T07:29:16.751Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:38:50.073Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/create-payment-intent-2026-12-29T07:38:50.073Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:38:50.073Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/create-payment-intent-2026-12-29T07:38:50.073Z"],"workRunningCount":1}
+[debug] [2026-12-29T07:38:50.073Z] Accepted request GET /clone-fd2b4/us-central1/api/create-payment-intent --> us-central1-api
+[debug] [2026-12-29T07:38:50.077Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T07:38:50.078Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/create-payment-intent, mapping to path=/create-payment-intent {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/create-payment-intent, mapping to path=/create-payment-intent"}}
+[debug] [2026-12-29T07:38:50.078Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T07:38:50.079Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T07:38:50.090Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 11.1998ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 11.1998ms"}}
+[debug] [2026-12-29T07:38:50.092Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T07:38:50.092Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T07:38:50.092Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:39:13.530Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/create-payment-intent%20300-2026-12-29T07:39:13.530Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:39:13.530Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/create-payment-intent%20300-2026-12-29T07:39:13.530Z"],"workRunningCount":1}
+[debug] [2026-12-29T07:39:13.530Z] Accepted request POST /clone-fd2b4/us-central1/api/create-payment-intent%20300 --> us-central1-api
+[debug] [2026-12-29T07:39:13.534Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T07:39:13.534Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/create-payment-intent%20300, mapping to path=/create-payment-intent%20300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/create-payment-intent%20300, mapping to path=/create-payment-intent%20300"}}
+[debug] [2026-12-29T07:39:13.534Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T07:39:13.536Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T07:39:13.579Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 42.9588ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 42.9588ms"}}
+[debug] [2026-12-29T07:39:13.579Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T07:39:13.579Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T07:39:13.579Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:40:21.389Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/create-payment-intent-2026-12-29T07:40:21.389Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:40:21.390Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/create-payment-intent-2026-12-29T07:40:21.389Z"],"workRunningCount":1}
+[debug] [2026-12-29T07:40:21.390Z] Accepted request POST /clone-fd2b4/us-central1/api/create-payment-intent?total=%20300 --> us-central1-api
+[debug] [2026-12-29T07:40:21.393Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T07:40:21.394Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/create-payment-intent?total=%20300, mapping to path=/create-payment-intent?total=%20300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/create-payment-intent?total=%20300, mapping to path=/create-payment-intent?total=%20300"}}
+[debug] [2026-12-29T07:40:21.394Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T07:40:21.394Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T07:40:21.400Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 6.3539ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 6.3539ms"}}
+[debug] [2026-12-29T07:40:21.401Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T07:40:21.402Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T07:40:21.402Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:42:12.697Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/create-payment-intent-2026-12-29T07:42:12.697Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:42:12.698Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/create-payment-intent-2026-12-29T07:42:12.697Z"],"workRunningCount":1}
+[debug] [2026-12-29T07:42:12.698Z] Accepted request POST /clone-fd2b4/us-central1/api/create-payment-intent --> us-central1-api
+[debug] [2026-12-29T07:42:12.704Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T07:42:12.704Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/create-payment-intent, mapping to path=/create-payment-intent {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/create-payment-intent, mapping to path=/create-payment-intent"}}
+[debug] [2026-12-29T07:42:12.704Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T07:42:12.705Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T07:42:12.710Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 5.1186ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 5.1186ms"}}
+[debug] [2026-12-29T07:42:12.710Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T07:42:12.710Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T07:42:12.711Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:42:42.738Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/paymentintent-2026-12-29T07:42:42.738Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:42:42.738Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/paymentintent-2026-12-29T07:42:42.738Z"],"workRunningCount":1}
+[debug] [2026-12-29T07:42:42.738Z] Accepted request POST /clone-fd2b4/us-central1/api/paymentintent --> us-central1-api
+[debug] [2026-12-29T07:42:42.740Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T07:42:42.740Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/paymentintent, mapping to path=/paymentintent {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/paymentintent, mapping to path=/paymentintent"}}
+[debug] [2026-12-29T07:42:42.740Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T07:42:42.741Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T07:42:42.745Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 4.2425ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 4.2425ms"}}
+[debug] [2026-12-29T07:42:42.745Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T07:42:42.745Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T07:42:42.745Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:43:44.856Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api-2026-12-29T07:43:44.856Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:43:44.857Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api-2026-12-29T07:43:44.856Z"],"workRunningCount":1}
+[debug] [2026-12-29T07:43:44.857Z] Accepted request GET /clone-fd2b4/us-central1/api --> us-central1-api
+[debug] [2026-12-29T07:43:44.859Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T07:43:44.859Z] [functions] Got req.url=/clone-fd2b4/us-central1/api, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api, mapping to path=/"}}
+[debug] [2026-12-29T07:43:44.859Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T07:43:44.860Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T07:43:44.866Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 6.1524ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 6.1524ms"}}
+[debug] [2026-12-29T07:43:44.867Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T07:43:44.867Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T07:43:44.867Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T07:43:45.041Z] Functions emulator received unknown request at path /favicon.ico
+[debug] [2026-12-29T08:16:47.596Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:16:47.596Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:16:47.597Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:16:47.596Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:16:47.597Z] Accepted request POST /clone-fd2b4/us-central1/api/payment/create?%20total=300 --> us-central1-api
+[debug] [2026-12-29T08:16:47.601Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:16:47.601Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?%20total=300, mapping to path=/payment/create?%20total=300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?%20total=300, mapping to path=/payment/create?%20total=300"}}
+[debug] [2026-12-29T08:16:47.601Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:16:47.602Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T08:16:47.619Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 16.8523ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 16.8523ms"}}
+[debug] [2026-12-29T08:16:47.619Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T08:16:47.620Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:16:47.620Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:33:22.391Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:33:22.391Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:33:22.391Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:33:22.391Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:33:22.391Z] Accepted request POST /clone-fd2b4/us-central1/api/payment/create?total=300 --> us-central1-api
+[debug] [2026-12-29T08:33:22.395Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:33:22.395Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300"}}
+[debug] [2026-12-29T08:33:22.395Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:33:22.396Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T08:33:22.404Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 8.8533ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 8.8533ms"}}
+[debug] [2026-12-29T08:33:22.405Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T08:33:22.405Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:33:22.405Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:33:24.325Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:33:24.325Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:33:24.326Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:33:24.325Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:33:24.326Z] Accepted request POST /clone-fd2b4/us-central1/api/payment/create?total=300 --> us-central1-api
+[debug] [2026-12-29T08:33:24.330Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:33:24.331Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300"}}
+[debug] [2026-12-29T08:33:24.331Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:33:24.332Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T08:33:24.336Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 4.1082ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 4.1082ms"}}
+[debug] [2026-12-29T08:33:24.341Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T08:33:24.341Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:33:24.341Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:33:25.171Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:33:25.171Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:33:25.171Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:33:25.171Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:33:25.171Z] Accepted request POST /clone-fd2b4/us-central1/api/payment/create?total=300 --> us-central1-api
+[debug] [2026-12-29T08:33:25.174Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:33:25.175Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300"}}
+[debug] [2026-12-29T08:33:25.175Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:33:25.175Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T08:33:25.182Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 7.2374ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 7.2374ms"}}
+[debug] [2026-12-29T08:33:25.187Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T08:33:25.188Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:33:25.188Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:33:25.365Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:33:25.365Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:33:25.365Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:33:25.365Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:33:25.365Z] Accepted request POST /clone-fd2b4/us-central1/api/payment/create?total=300 --> us-central1-api
+[debug] [2026-12-29T08:33:25.368Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:33:25.368Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300"}}
+[debug] [2026-12-29T08:33:25.368Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:33:25.369Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T08:33:25.372Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 3.1758ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 3.1758ms"}}
+[debug] [2026-12-29T08:33:25.372Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T08:33:25.372Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:33:25.372Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:33:25.536Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:33:25.536Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:33:25.537Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:33:25.536Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:33:25.537Z] Accepted request POST /clone-fd2b4/us-central1/api/payment/create?total=300 --> us-central1-api
+[debug] [2026-12-29T08:33:25.540Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:33:25.540Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300"}}
+[debug] [2026-12-29T08:33:25.540Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:33:25.541Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T08:33:25.544Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 3.9041ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 3.9041ms"}}
+[debug] [2026-12-29T08:33:25.547Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T08:33:25.547Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:33:25.547Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:33:25.767Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:33:25.767Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:33:25.767Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:33:25.767Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:33:25.767Z] Accepted request POST /clone-fd2b4/us-central1/api/payment/create?total=300 --> us-central1-api
+[debug] [2026-12-29T08:33:25.769Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:33:25.770Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300"}}
+[debug] [2026-12-29T08:33:25.770Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:33:25.770Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T08:33:25.773Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 3.0883ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 3.0883ms"}}
+[debug] [2026-12-29T08:33:25.781Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T08:33:25.781Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:33:25.781Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:37:14.066Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:37:14.066Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:37:14.067Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:37:14.066Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:37:14.067Z] Accepted request POST /clone-fd2b4/us-central1/api/payment/create?total=200 --> us-central1-api
+[debug] [2026-12-29T08:37:14.070Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:37:14.070Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=200, mapping to path=/payment/create?total=200 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=200, mapping to path=/payment/create?total=200"}}
+[debug] [2026-12-29T08:37:14.070Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:37:14.071Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T08:37:14.078Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 7.3557ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 7.3557ms"}}
+[debug] [2026-12-29T08:37:14.081Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T08:37:14.082Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:37:14.082Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:37:33.139Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:37:33.139Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:37:33.139Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:37:33.139Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:37:33.139Z] Accepted request POST /clone-fd2b4/us-central1/api/payment/create?total=300 --> us-central1-api
+[debug] [2026-12-29T08:37:33.142Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:37:33.142Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300"}}
+[debug] [2026-12-29T08:37:33.142Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:37:33.143Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: BUSY"}}
+[debug] [2026-12-29T08:37:33.146Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 3.7362ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 3.7362ms"}}
+[debug] [2026-12-29T08:37:33.148Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: IDLE"}}
+[debug] [2026-12-29T08:37:33.148Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:37:33.148Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:38:22.449Z] File C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\index.js changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\index.js changed, reloading triggers"}}
+[debug] [2026-12-29T08:38:23.457Z] Validating nodejs source
+[debug] [2026-12-29T08:38:26.424Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0",
+    "stripe": "^23.4.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^4.0.0"
+  },
+  "private": true
+}
+[debug] [2026-12-29T08:38:26.424Z] Building nodejs source
+[debug] [2026-12-29T08:38:26.424Z] Failed to find version of module node: reached end of search path C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\node_modules
+[warn] !  functions: Your requested "node" version "24" doesn't match your global version "26". Using node@26 from host. 
+[info] i  functions: Loaded environment variables from functions\.env 
+[debug] [2026-12-29T08:38:26.429Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-12-29T08:38:26.440Z] Found firebase-functions binary at 'C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8521
+
+[error] ◇ injected env (0) from .env
+
+[debug] [2026-12-29T08:38:28.879Z] Got response from /__/functions.yaml {"specVersion":"v1alpha1","endpoints":{"api":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":10,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"secretEnvironmentVariables":null,"platform":"gcfv2","labels":{},"httpsTrigger":{},"entryPoint":"api"}},"extensions":{},"requiredAPIs":[]}
+[info] +  functions: Loaded functions definitions from source: api. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: api."}}
+[debug] [2026-12-29T08:38:31.964Z] [worker-pool] Shutting down IDLE worker (us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] Shutting down IDLE worker (us-central1-api)"}}
+[debug] [2026-12-29T08:38:31.964Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: FINISHING {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: FINISHING"}}
+[debug] [2026-12-29T08:38:32.002Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: exited {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: exited"}}
+[debug] [2026-12-29T08:38:32.002Z] [worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: FINISHED {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-8efc983b-cf8c-4beb-a7af-c75a4cdbeff3]: FINISHED"}}
+[debug] [2026-12-29T08:38:41.587Z] File C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\index.js changed, reloading triggers {"metadata":{"emulator":{"name":"functions"},"message":"File C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\index.js changed, reloading triggers"}}
+[debug] [2026-12-29T08:38:42.593Z] Validating nodejs source
+[debug] [2026-12-29T08:38:44.444Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0",
+    "stripe": "^23.4.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^4.0.0"
+  },
+  "private": true
+}
+[debug] [2026-12-29T08:38:44.444Z] Building nodejs source
+[debug] [2026-12-29T08:38:44.444Z] Failed to find version of module node: reached end of search path C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\node_modules
+[warn] !  functions: Your requested "node" version "24" doesn't match your global version "26". Using node@26 from host. 
+[info] i  functions: Loaded environment variables from functions\.env 
+[debug] [2026-12-29T08:38:44.446Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-12-29T08:38:44.451Z] Found firebase-functions binary at 'C:\AMAZONWEBSITE_FRONTENDAND BACKEND\my-app\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8506
+
+[error] ◇ injected env (0) from .env
+
+[debug] [2026-12-29T08:38:46.764Z] Got response from /__/functions.yaml {"specVersion":"v1alpha1","endpoints":{"api":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":10,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"secretEnvironmentVariables":[{"key":"STRIPE_SECRET_KEY"}],"platform":"gcfv2","labels":{},"httpsTrigger":{},"entryPoint":"api"}},"extensions":{},"requiredAPIs":[]}
+[info] +  functions: Loaded functions definitions from source: api. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: api."}}
+[debug] [2026-12-29T08:40:01.581Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/api/create-payment-intent-2026-12-29T08:40:01.581Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:40:01.581Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/api/create-payment-intent-2026-12-29T08:40:01.581Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:40:01.581Z] Accepted request POST /clone-fd2b4/us-central1/api/api/create-payment-intent --> us-central1-api
+[debug] [2026-12-29T08:40:01.584Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:40:01.584Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/api/create-payment-intent, mapping to path=/api/create-payment-intent {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/api/create-payment-intent, mapping to path=/api/create-payment-intent"}}
+[debug] [2026-12-29T08:40:01.584Z] [worker-pool] Cleaned up workers for us-central1-api: 1 --> 0 {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] Cleaned up workers for us-central1-api: 1 --> 0"}}
+[info] i  functions: Loaded environment variables from functions\.env 
+[debug] [2026-12-29T08:40:01.786Z] [worker-pool] addWorker(us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] addWorker(us-central1-api)"}}
+[debug] [2026-12-29T08:40:01.786Z] [worker-pool] Adding worker with key us-central1-api, total=1 {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] Adding worker with key us-central1-api, total=1"}}
+[debug] [2026-12-29T08:40:06.433Z] [runtime-status] [26420] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.10.0","resolution":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\node_modules\\firebase-admin\\lib\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [26420] Resolved module firebase-admin {\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\\\\node_modules\\\\firebase-admin\\\\lib\\\\index.js\"}"}}
+[debug] [2026-12-29T08:40:06.435Z] [runtime-status] [26420] Resolved module firebase-functions {"declared":true,"installed":true,"version":"7.4.1","resolution":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\node_modules\\firebase-functions\\lib\\v2\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [26420] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"7.4.1\",\"resolution\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\\\\node_modules\\\\firebase-functions\\\\lib\\\\v2\\\\index.js\"}"}}
+[debug] [2026-12-29T08:40:06.435Z] [runtime-status] [26420] Outgoing network have been stubbed. [{"name":"http","status":"mocked"},{"name":"http","status":"mocked"},{"name":"https","status":"mocked"},{"name":"https","status":"mocked"},{"name":"net","status":"mocked"}] {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [26420] Outgoing network have been stubbed. [{\"name\":\"http\",\"status\":\"mocked\"},{\"name\":\"http\",\"status\":\"mocked\"},{\"name\":\"https\",\"status\":\"mocked\"},{\"name\":\"https\",\"status\":\"mocked\"},{\"name\":\"net\",\"status\":\"mocked\"}]"}}
+[debug] [2026-12-29T08:40:06.436Z] [runtime-status] [26420] Resolved module firebase-functions {"declared":true,"installed":true,"version":"7.4.1","resolution":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\node_modules\\firebase-functions\\lib\\v2\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [26420] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"7.4.1\",\"resolution\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\\\\node_modules\\\\firebase-functions\\\\lib\\\\v2\\\\index.js\"}"}}
+[debug] [2026-12-29T08:40:06.436Z] [runtime-status] [26420] Detected firebase-functions v7+, skipping legacy stubs. {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [26420] Detected firebase-functions v7+, skipping legacy stubs."}}
+[debug] [2026-12-29T08:40:06.436Z] [runtime-status] [26420] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.10.0","resolution":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\node_modules\\firebase-admin\\lib\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [26420] Resolved module firebase-admin {\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\\\\node_modules\\\\firebase-admin\\\\lib\\\\index.js\"}"}}
+[debug] [2026-12-29T08:40:06.581Z] [runtime-status] [26420] Resolved module firebase-functions {"declared":true,"installed":true,"version":"7.4.1","resolution":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\node_modules\\firebase-functions\\lib\\v2\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [26420] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"7.4.1\",\"resolution\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\\\\node_modules\\\\firebase-functions\\\\lib\\\\v2\\\\index.js\"}"}}
+[debug] [2026-12-29T08:40:07.458Z] [runtime-status] [26420] firebase-admin has been stubbed. {"adminResolution":{"declared":true,"installed":true,"version":"13.10.0","resolution":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions\\node_modules\\firebase-admin\\lib\\index.js"}} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [26420] firebase-admin has been stubbed. {\"adminResolution\":{\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\\\\node_modules\\\\firebase-admin\\\\lib\\\\index.js\"}}"}}
+[info] >  ◇ injected env (0) from .env {"user":"◇ injected env (0) from .env","metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"\u001b[90m> \u001b[39m ◇ injected env (0) from .env"}}
+[debug] [2026-12-29T08:40:08.414Z] [runtime-status] [26420] Functions runtime initialized. {"cwd":"C:\\AMAZONWEBSITE_FRONTENDAND BACKEND\\my-app\\functions","node_version":"26.14.0"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [26420] Functions runtime initialized. {\"cwd\":\"C:\\\\AMAZONWEBSITE_FRONTENDAND BACKEND\\\\my-app\\\\functions\",\"node_version\":\"26.14.0\"}"}}
+[debug] [2026-12-29T08:40:08.414Z] [runtime-status] [26420] Listening to port: \\?\pipe\fire_emu_1321f75ad2339758 {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[runtime-status] [26420] Listening to port: \\\\?\\pipe\\fire_emu_1321f75ad2339758"}}
+[debug] [2026-12-29T08:40:08.480Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE"}}
+[debug] [2026-12-29T08:40:08.480Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:40:08.481Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: BUSY"}}
+[debug] [2026-12-29T08:40:08.513Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 32.0276ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 32.0276ms"}}
+[debug] [2026-12-29T08:40:08.513Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE"}}
+[debug] [2026-12-29T08:40:08.513Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:40:08.513Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:42:22.223Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/api/create-payment-intent-2026-12-29T08:42:22.222Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:42:22.223Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/api/create-payment-intent-2026-12-29T08:42:22.222Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:42:22.223Z] Accepted request POST /clone-fd2b4/us-central1/api/api/create-payment-intent?total=300 --> us-central1-api
+[debug] [2026-12-29T08:42:22.227Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:42:22.228Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/api/create-payment-intent?total=300, mapping to path=/api/create-payment-intent?total=300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/api/create-payment-intent?total=300, mapping to path=/api/create-payment-intent?total=300"}}
+[debug] [2026-12-29T08:42:22.228Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:42:22.228Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: BUSY"}}
+[debug] [2026-12-29T08:42:22.237Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 8.75ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 8.75ms"}}
+[debug] [2026-12-29T08:42:22.237Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE"}}
+[debug] [2026-12-29T08:42:22.237Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:42:22.237Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:42:27.258Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/api/create-payment-intent-2026-12-29T08:42:27.258Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:42:27.258Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/api/create-payment-intent-2026-12-29T08:42:27.258Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:42:27.258Z] Accepted request POST /clone-fd2b4/us-central1/api/api/create-payment-intent?total=300 --> us-central1-api
+[debug] [2026-12-29T08:42:27.260Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:42:27.260Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/api/create-payment-intent?total=300, mapping to path=/api/create-payment-intent?total=300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/api/create-payment-intent?total=300, mapping to path=/api/create-payment-intent?total=300"}}
+[debug] [2026-12-29T08:42:27.260Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:42:27.260Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: BUSY"}}
+[debug] [2026-12-29T08:42:27.263Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 2.8624ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 2.8624ms"}}
+[debug] [2026-12-29T08:42:27.263Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE"}}
+[debug] [2026-12-29T08:42:27.263Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:42:27.263Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:42:38.093Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/api/create-payment-intent-2026-12-29T08:42:38.093Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:42:38.093Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/api/create-payment-intent-2026-12-29T08:42:38.093Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:42:38.093Z] Accepted request POST /clone-fd2b4/us-central1/api/api/create-payment-intent?total=1000 --> us-central1-api
+[debug] [2026-12-29T08:42:38.095Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:42:38.095Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/api/create-payment-intent?total=1000, mapping to path=/api/create-payment-intent?total=1000 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/api/create-payment-intent?total=1000, mapping to path=/api/create-payment-intent?total=1000"}}
+[debug] [2026-12-29T08:42:38.095Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:42:38.096Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: BUSY"}}
+[debug] [2026-12-29T08:42:38.103Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 6.8995ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 6.8995ms"}}
+[debug] [2026-12-29T08:42:38.104Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE"}}
+[debug] [2026-12-29T08:42:38.104Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:42:38.104Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:44:59.618Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:44:59.618Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:44:59.618Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:44:59.618Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:44:59.618Z] Accepted request POST /clone-fd2b4/us-central1/api/payment/create?total=1000 --> us-central1-api
+[debug] [2026-12-29T08:44:59.622Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:44:59.622Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=1000, mapping to path=/payment/create?total=1000 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=1000, mapping to path=/payment/create?total=1000"}}
+[debug] [2026-12-29T08:44:59.622Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:44:59.623Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: BUSY"}}
+[debug] [2026-12-29T08:44:59.631Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 8.3155ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 8.3155ms"}}
+[debug] [2026-12-29T08:44:59.631Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE"}}
+[debug] [2026-12-29T08:44:59.631Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:44:59.632Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:45:53.702Z] [work-queue] {"queuedWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:45:53.702Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-29T08:45:53.702Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/clone-fd2b4/us-central1/api/payment/create-2026-12-29T08:45:53.702Z"],"workRunningCount":1}
+[debug] [2026-12-29T08:45:53.702Z] Accepted request POST /clone-fd2b4/us-central1/api/payment/create?total=300 --> us-central1-api
+[debug] [2026-12-29T08:45:53.707Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-29T08:45:53.707Z] [functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300 {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/clone-fd2b4/us-central1/api/payment/create?total=300, mapping to path=/payment/create?total=300"}}
+[debug] [2026-12-29T08:45:53.707Z] [worker-pool] submitRequest(triggerId=us-central1-api) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-api)"}}
+[info] i  functions: Beginning execution of "us-central1-api" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Beginning execution of \"us-central1-api\""}}
+[debug] [2026-12-29T08:45:53.708Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: BUSY"}}
+[debug] [2026-12-29T08:45:53.713Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=finish"}}
+[info] i  functions: Finished "us-central1-api" in 5.529ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finished \"us-central1-api\" in 5.529ms"}}
+[debug] [2026-12-29T08:45:53.716Z] [worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"[worker-us-central1-api-fa58d6ea-0a88-4130-a682-b973ace97adf]: IDLE"}}
+[debug] [2026-12-29T08:45:53.717Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-api"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-29T08:45:53.717Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}

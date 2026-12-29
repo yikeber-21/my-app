@@ -205,6 +205,14 @@
   text-decoration: none;
 }
 
+button.header-account {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #fff;
+  cursor: pointer;
+  text-align: left;
+}
+
 .header-cart {
   align-items: flex-end;
   color: #fff;
