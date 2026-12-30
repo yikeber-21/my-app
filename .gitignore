@@ -10,7 +10,7 @@
 /build
 
 # local environment and secrets
-.env
+.env.example
 src/.env
 .env.local
 .env.development.local
