@@ -1,5 +1,3 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
 /node_modules
 /.pnp
@@ -11,13 +9,25 @@
 # production
 /build
 
-# misc
-.DS_Store
+# local environment and secrets
+.env
+src/.env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
+# Firebase functions
+functions/.env
+functions/.env.*
+!functions/.env.example
+
+# logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+firebase-debug.log
+firebase-debug.*.log
+
+# misc
+.DS_Store

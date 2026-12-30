@@ -1,4 +1,8 @@
-# Getting Started with Create React App
+# Amazon Website
+
+GitHub repository: [https://github.com/yikeber-21/my-app](https://github.com/yikeber-21/my-app)
+
+## Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
